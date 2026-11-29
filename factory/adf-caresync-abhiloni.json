@@ -1,0 +1,12 @@
+{
+	"name": "adf-caresync-abhiloni",
+	"properties": {
+		"globalParameters": {
+			"email_receipent": {
+				"type": "string",
+				"value": "abhishekloni01@gmail.com"
+			}
+		}
+	},
+	"location": "centralindia"
+}
